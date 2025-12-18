@@ -1,0 +1,11 @@
+{
+    "name": "John Doe",
+    "age": 21,
+    "email": "heexy@hotmail",
+    "isSubscribed": true,
+    "hobbies": ["Reading", "Running", "Eating"],
+    "address": {
+        "city": "New York",
+        "idk": true
+    }
+}
